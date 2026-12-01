@@ -1,0 +1,59 @@
+{
+  "name": "eugene-erg/printf-format-parser",
+  "description": "printf format strings in the Java (Android), C (gettext) and Objective-C (iOS) dialects: exact parsing and rebuilding, and conversion to and from ICU MessageFormat",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "EugeneErg\\PrintfFormatParser\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "require": {
+    "php": "^8.2",
+    "eugene-erg/icu-message-format-parser": "^2.0.2"
+  },
+  "config": {
+    "allow-plugins": {
+      "phpstan/extension-installer": true
+    },
+    "sort-packages": true
+  },
+  "require-dev": {
+    "laravel/pint": "^1.32",
+    "phpstan/extension-installer": "^1.4",
+    "phpstan/phpstan": "^2.2",
+    "phpstan/phpstan-deprecation-rules": "^2.0",
+    "phpstan/phpstan-phpunit": "^2.1",
+    "phpstan/phpstan-strict-rules": "^2.1",
+    "phpunit/phpunit": "^12.5",
+    "ext-intl": "*"
+  },
+  "scripts": {
+    "lint": "pint --test",
+    "fix": "pint",
+    "analyse": "phpstan analyse --memory-limit=1G",
+    "test": "phpunit",
+    "coverage": "XDEBUG_MODE=coverage phpunit --coverage-text --coverage-filter src",
+    "check": [
+      "@lint",
+      "@analyse",
+      "@test"
+    ]
+  },
+  "keywords": [
+    "printf",
+    "sprintf",
+    "format",
+    "icu",
+    "android",
+    "gettext",
+    "ios",
+    "i18n"
+  ]
+}
