@@ -16,7 +16,7 @@
   "minimum-stability": "stable",
   "require": {
     "php": "^8.2",
-    "eugene-erg/icu-message-format-parser": "^2.0.2"
+    "eugene-erg/icu-message-format-parser": "^3.0"
   },
   "config": {
     "allow-plugins": {
